@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <form>
+        <h1>Регистрация</h1>
+        <label>
+            Имя
+            <input placeholder="Введите имя" type="text">
+        </label>
+        <label>
+            Пароль
+            <input placeholder="Введите пароль" type="password">
+        </label>
+        <label>
+            Email
+            <input type="email" placeholder="Email" required>
+            <small>Введите email в формате name@mail.com</small>
+        </label>
+        <label>
+            Телефон
+            <input type="tel" placeholder="Телефон">
+        </label>
+        <label>
+            Возраст
+            <input type="number" placeholder="Возраст" min="0" max="100">
+        </label>
+        <label>
+            Сайт
+            <input type="url" placeholder="Сайт">
+        </label>
+        <label>
+            Поиск
+            <input type="search" placeholder="Поиск">
+        </label>
+        <label>
+            Цвет
+            <input type="color">
+        </label>
+        <label>
+            Диапазон
+            <input type="range" min="0" max="100" value="50">
+        </label>
+        <fieldset>
+            <legend>Параметры</legend>
+            <label class="checkbox-label">
+                <input type="checkbox" checked>
+                Согласен на условия
+            </label>
+            <div class="radio-group">
+                <span>Выберите пол:</span>
+                <label><input name="gender" type="radio"> Муж</label>
+                <label><input name="gender" type="radio"> Жен</label>
+            </div>
+        </fieldset>
+        <label>
+            Файл
+            <input type="file">
+        </label>
+        <label>
+            Дата
+            <input type="date">
+        </label>
+        <label>
+            Время
+            <input type="time">
+        </label>
+        <label>
+            Дата и время
+            <input type="datetime-local">
+        </label>
+        <label>
+            Неделя
+            <input type="week">
+        </label>
+        <button type="submit">Отправить</button>
+    </form>
+
+
+
+</body>
+
+</html>
